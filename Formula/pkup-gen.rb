@@ -5,23 +5,23 @@
 class PkupGen < Formula
   desc "Simple tool to generate PKUP artifacts."
   homepage "http://github.com/pPrecel/pkup-gen"
-  version "6.0.2"
+  version "6.1.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/pPrecel/pkup-gen/releases/download/6.0.2/pkup-gen_6.0.2_darwin_amd64.tar.gz"
-      sha256 "caead064e232fcf719bf7b3a978a57cc10b7e9469d8511ae9ba2541cf6b97bc2"
+      url "https://github.com/pPrecel/pkup-gen/releases/download/6.1.0/pkup-gen_6.1.0_darwin_amd64.tar.gz"
+      sha256 "5b584488acfe7ce414a62b7e48fa441ff568c18c1199dad671f05bbb50e9015b"
 
-      def install
+      define_method(:install) do
         bin.install "pkup"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/pPrecel/pkup-gen/releases/download/6.0.2/pkup-gen_6.0.2_darwin_arm64.tar.gz"
-      sha256 "bbb3da7dc464324fbb5ce60af386b7e99fe06a79d942352eb0cce64c860fcbfc"
+      url "https://github.com/pPrecel/pkup-gen/releases/download/6.1.0/pkup-gen_6.1.0_darwin_arm64.tar.gz"
+      sha256 "26136aa1c30cd266ff3172ac98ef4fbf124d85e55ae9266caf3e3a1e709bfe1a"
 
-      def install
+      define_method(:install) do
         bin.install "pkup"
       end
     end
@@ -29,23 +29,23 @@ class PkupGen < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pPrecel/pkup-gen/releases/download/6.0.2/pkup-gen_6.0.2_linux_amd64.tar.gz"
-      sha256 "ffe0ae91511de8a2254ae96aa3a84860eec70ec01c3c6e1c9d39b572cb17fde4"
-      def install
+      url "https://github.com/pPrecel/pkup-gen/releases/download/6.1.0/pkup-gen_6.1.0_linux_amd64.tar.gz"
+      sha256 "dbf31e2be08f326c9c2b237dfbf42e36d37c908db786de3d295771c0d1c0ff54"
+      define_method(:install) do
         bin.install "pkup"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/pPrecel/pkup-gen/releases/download/6.0.2/pkup-gen_6.0.2_linux_armv7.tar.gz"
-      sha256 "40ce1bf50252a800f454d9bf8eda739ab04b0ab7c386557ab4e99c967729dd12"
-      def install
+      url "https://github.com/pPrecel/pkup-gen/releases/download/6.1.0/pkup-gen_6.1.0_linux_armv7.tar.gz"
+      sha256 "06ae3c1fbc91f7783bd3453c92356501b4c2aff2ec2fc92821b73fe29bec6c8a"
+      define_method(:install) do
         bin.install "pkup"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pPrecel/pkup-gen/releases/download/6.0.2/pkup-gen_6.0.2_linux_arm64.tar.gz"
-      sha256 "3664b32d08e7704752ca29ac46547643c24de731359e3d08fe79fa7270e050ef"
-      def install
+      url "https://github.com/pPrecel/pkup-gen/releases/download/6.1.0/pkup-gen_6.1.0_linux_arm64.tar.gz"
+      sha256 "c69abe49cd6da083d4d4e2e596213b05baa2c3922e85628239e15bb53b811b8b"
+      define_method(:install) do
         bin.install "pkup"
       end
     end
