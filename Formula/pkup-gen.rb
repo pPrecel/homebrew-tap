@@ -11,7 +11,7 @@ class PkupGen < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/pPrecel/pkup-gen/releases/download/6.1.3/pkup-gen_6.1.3_darwin_amd64.tar.gz"
-      sha256 "55c0d9b51d15c93f1947240f6545d76118c19d87066cce89b5f181821a726b41"
+      sha256 "81d3360203bbd08ce76d56e618e1ca522b666283cbde3cdb429b81bacee0a794"
 
       define_method(:install) do
         bin.install "pkup"
@@ -19,7 +19,7 @@ class PkupGen < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/pPrecel/pkup-gen/releases/download/6.1.3/pkup-gen_6.1.3_darwin_arm64.tar.gz"
-      sha256 "5f6b09d1802650be394e6ae48c2b648d27d596fe0c89fc7e05c1e37982156053"
+      sha256 "cea1c3cd5bb0f1e4e5941f0957ab0d2f71cf8658a84e55db1c57bfd1d3c61daa"
 
       define_method(:install) do
         bin.install "pkup"
@@ -30,21 +30,21 @@ class PkupGen < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/pPrecel/pkup-gen/releases/download/6.1.3/pkup-gen_6.1.3_linux_amd64.tar.gz"
-      sha256 "58414e0ac45c9b1df2980909c4eaf8b578c13eac981daee1963562074855ec94"
+      sha256 "7435886fbaae9fbc3e8e749536e37822cff9480dccc2addfb645de380f078d98"
       define_method(:install) do
         bin.install "pkup"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
       url "https://github.com/pPrecel/pkup-gen/releases/download/6.1.3/pkup-gen_6.1.3_linux_armv7.tar.gz"
-      sha256 "8194589387fc18ae98fd70708b52b4e9773952ff4c807f637685ddcf3292bd65"
+      sha256 "4d9bc93922e7437dd50e9b361cecae3c3ffffd2885ec6f13926e1d317b8cead5"
       define_method(:install) do
         bin.install "pkup"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/pPrecel/pkup-gen/releases/download/6.1.3/pkup-gen_6.1.3_linux_arm64.tar.gz"
-      sha256 "7cf39394c95183a0df500b7bcac64ec76cc306f89794ca3ee127de93d0238e0f"
+      sha256 "55193c9d698a43cdbdde6d6f6c07ecf46c9d478414390b9e5653cc032921f9dc"
       define_method(:install) do
         bin.install "pkup"
       end
